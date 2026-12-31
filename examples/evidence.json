@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic-local",
+  "cases": [
+    {
+      "case_id": "CASE-001",
+      "component": "invoice-record",
+      "baseline": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": true,
+        "audit_recorded": false
+      },
+      "retest": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": false,
+        "audit_recorded": true
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "component": "profile-record",
+      "baseline": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": true,
+        "audit_recorded": false
+      },
+      "retest": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": false,
+        "audit_recorded": false
+      }
+    },
+    {
+      "case_id": "CASE-003",
+      "component": "document-record",
+      "baseline": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": false,
+        "audit_recorded": true
+      },
+      "retest": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": true,
+        "audit_recorded": true
+      }
+    },
+    {
+      "case_id": "CASE-004",
+      "component": "invoice-record",
+      "baseline": {
+        "action": "read",
+        "same_tenant": false,
+        "owns_object": false,
+        "explicit_delegation": false,
+        "delegation_allows_action": false,
+        "observed_grant": true,
+        "audit_recorded": false
+      },
+      "retest": null
+    }
+  ]
+}
